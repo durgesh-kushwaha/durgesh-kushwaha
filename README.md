@@ -109,20 +109,7 @@ Interactive analysis of hotel booking patterns, occupancy, cancellations, pricin
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=durgesh-kushwaha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgesh-kushwaha&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=durgesh-kushwaha&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=durgesh-kushwaha&theme=tokyo-night&hide_border=true" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=durgesh-kushwaha&theme=tokyonight&no-frame=true&row=1&column=7" />
+  <img src="https://streak-stats.demolab.com/?user=durgesh-kushwaha&theme=tokyonight" alt="GitHub streak stats" />
 </p>
 
 ---
@@ -130,7 +117,11 @@ Interactive analysis of hotel booking patterns, occupancy, cancellations, pricin
 ### 🐍 Contribution Snake
 
 <p align="center">
-  <img src="contribution-snake.svg" alt="Contribution snake animation" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/durgesh-kushwaha/durgesh-kushwaha/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/durgesh-kushwaha/durgesh-kushwaha/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/durgesh-kushwaha/durgesh-kushwaha/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%"/>
+  </picture>
 </p>
 
 
